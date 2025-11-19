@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Aspass Connect",
+  "description": "Real-time discovery for nearby opportunities. Aggregate WhatsApp job chats, verify them with AI, and map them for local visibility.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

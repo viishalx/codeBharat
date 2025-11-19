@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aspass Connect</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      /* Custom Map Styles for Dark Mode */
+      .leaflet-popup-content-wrapper, .leaflet-popup-tip {
+        background: #1f2937; /* Gray-800 */
+        color: #f3f4f6; /* Gray-100 */
+        border: 1px solid #374151;
+      }
+      .leaflet-container {
+        background: #111827;
+      }
+      .custom-div-icon {
+        background: transparent;
+        border: none;
+      }
+      .pulse-ring {
+        display: block;
+        border-radius: 50%;
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        animation: pulsate 2s ease-out;
+        animation-iteration-count: infinite; 
+        opacity: 0.0;
+        box-shadow: 0 0 1px 2px #3b82f6;
+        animation-delay: 1.1s;
+      }
+      @keyframes pulsate {
+        0% {-webkit-transform: scale(0.1, 0.1); opacity: 0.0;}
+        50% {opacity: 1.0;}
+        100% {-webkit-transform: scale(1.2, 1.2); opacity: 0.0;}
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "leaflet": "https://aistudiocdn.com/leaflet@^1.9.4",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-900 text-white antialiased overflow-hidden">
+    <div id="root"></div>
+  </body>
+</html>
